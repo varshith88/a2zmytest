@@ -1,0 +1,26 @@
+text,difficulty,question_type,subject,options,correct_answer,category
+What does CPU stand for?,Easy,MCQ,IT,"["Central Processing Unit", "Computer Program Unit", "Central Peripheral Unit", "Control Processing Unit"]",Central Processing Unit,IT
+Which language is primarily used for web development?,Easy,MCQ,IT,"["HTML", "Python", "Java", "All of the above"]",All of the above,IT
+What is the function of an operating system?,Easy,MCQ,IT,"["Manage hardware", "Run applications", "Provide UI", "All of the above"]",All of the above,IT
+What does RAM stand for?,Easy,MCQ,IT,"["Random Access Memory", "Read Access Memory", "Read Application Memory", "Random Application Module"]",Random Access Memory,IT
+Which company developed the Windows OS?,Easy,MCQ,IT,"["Apple", "Microsoft", "IBM", "Google"]",Microsoft,IT
+What is the full form of HTTP?,Easy,MCQ,IT,"["HyperText Transfer Protocol", "HyperTerminal Transfer Protocol", "HighText Transfer Protocol", "HyperTool Transfer Protocol"]",HyperText Transfer Protocol,IT
+Which device is used to connect a computer to a network?,Easy,MCQ,IT,"["Modem", "Mouse", "Keyboard", "Printer"]",Modem,IT
+What is the primary purpose of a database?,Easy,MCQ,IT,"["To store data", "To delete data", "To secure network", "To edit images"]",To store data,IT
+What does URL stand for?,Easy,MCQ,IT,"["Uniform Resource Locator", "Universal Resource Locator", "Uniform Retrieval Link", "Unified Resource Link"]",Uniform Resource Locator,IT
+Which protocol is used to send emails?,Easy,MCQ,IT,"["SMTP", "FTP", "HTTP", "TCP"]",SMTP,IT
+What is the binary equivalent of the decimal number 10?,Easy,MCQ,IT,"["1010", "1001", "1111", "1100"]",1010,IT
+Which of the following is a programming language?,Easy,MCQ,IT,"["Python", "Linux", "Windows", "Cisco"]",Python,IT
+What is the full form of HTML?,Easy,MCQ,IT,"["HyperText Markup Language", "HighText Machine Language", "HyperText Machine Language", "None of the above"]",HyperText Markup Language,IT
+What is phishing in cybersecurity?,Easy,MCQ,IT,"["Scam email", "Spam email", "Malware attack", "None of the above"]",Scam email,IT
+Which port is used for HTTP?,Easy,MCQ,IT,"["80", "21", "443", "25"]",80,IT
+What is a compiler?,Easy,MCQ,IT,"["Translates code", "Runs software", "Stores data", "Connects to internet"]",Translates code,IT
+Which of the following is NOT an input device?,Easy,MCQ,IT,"["Keyboard", "Monitor", "Mouse", "Speaker"]",Monitor,IT
+Which technology is used for wireless communication?,Easy,MCQ,IT,"["Bluetooth", "Ethernet", "Fiber", "LAN"]",Bluetooth,IT
+What does SSD stand for in computer storage?,Easy,MCQ,IT,"["Solid State Drive", "Static State Drive", "Sequential Storage Device", "Solid Static Disk"]",Solid State Drive,IT
+Which part of the computer performs calculations?,Easy,MCQ,IT,"["CPU", "RAM", "HDD", "Monitor"]",CPU,IT
+Which company manufactures the iPhone?,Easy,MCQ,IT,"["Google", "Samsung", "Microsoft", "Apple"]",Apple,IT
+What is cloud computing?,Easy,MCQ,IT,"["Storing data online", "Gaming", "Compiling programs", "Building hardware"]",Storing data online,IT
+Which of the following is an open-source OS?,Easy,MCQ,IT,"["Linux", "Windows", "iOS", "MacOS"]",Linux,IT
+What is the function of a router?,Easy,MCQ,IT,"["Direct data traffic", "Print documents", "Input data", "Play sound"]",Direct data traffic,IT
+What is the shortcut for 'copy' on Windows?,Easy,MCQ,IT,"["Ctrl + C", "Ctrl + V", "Ctrl + X", "Ctrl + A"]",Ctrl + C,IT

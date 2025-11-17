@@ -1,0 +1,12 @@
+text,question_type,category,subject,difficulty,options,correct_answer
+"Which language is primarily used for structuring web pages?",multiple_choice,IT,Programming,Easy,"[""HTML"",""CSS"",""SQL"",""XML""]","HTML"
+"React is a __________.",multiple_choice,IT,Frontend,Easy,"[""JavaScript library"",""Programming language"",""Database"",""Web server""]","JavaScript library"
+"2 + 2 = ?",multiple_choice,Non-IT,Mathematics,Easy,"[""3"",""4"",""5""]","4"
+"The Earth is roughly spherical in shape.",true_false,Non-IT,General,Easy,,true
+"HTTP stands for?",short_answer,IT,Networking,Medium,,"HyperText Transfer Protocol"
+"CSS is used primarily for styling web pages.",true_false,IT,Frontend,Easy,,true
+"Which one is a NoSQL database?",multiple_choice,IT,Databases,Medium,"[""MongoDB"",""MySQL"",""PostgreSQL"",""SQLite""]","MongoDB"
+"Capital of India is?",multiple_choice,Non-IT,General,Easy,"[""Mumbai"",""Delhi"",""Kolkata"",""Chennai""]","Delhi"
+"In programming, a bug refers to an error or flaw in the code.",true_false,Non-IT,General,Easy,,true
+"Which protocol is used to send emails?",multiple_choice,IT,Networking,Medium,"[""SMTP"",""HTTP"",""FTP"",""SSH""]","SMTP"
+
